@@ -8,6 +8,8 @@
 
 The mod is only needed on the server or in singleplayer.
 
+https://github.com/user-attachments/assets/ddbb4c59-ba29-4903-abf1-ed51c54671c8
+
 ## Features
 
 ### Cartography Table
