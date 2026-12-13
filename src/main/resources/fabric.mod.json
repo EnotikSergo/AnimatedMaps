@@ -1,0 +1,21 @@
+{
+	"schemaVersion": 1,
+	"id": "animatedmaps",
+	"version": "${version}",
+	"name": "Animated Maps",
+	"description": "Combine map arts into an animated map at the cartography table and hang it in an item frame.",
+	"authors": ["EnotikSergo"],
+	"license": "CC0-1.0",
+	"icon": "assets/animatedmaps/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["animatedmaps.AnimatedMaps"]
+	},
+	"mixins": ["animatedmaps.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

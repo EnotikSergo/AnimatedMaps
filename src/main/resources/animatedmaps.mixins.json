@@ -1,0 +1,17 @@
+{
+	"required": true,
+	"package": "animatedmaps.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"BlockAttachedEntityMixin",
+		"CartographyAdditionalSlotMixin",
+		"CartographyTableMenuMixin",
+		"ItemFrameAccessor"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
